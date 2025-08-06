@@ -1,0 +1,324 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+/* SKY */
+.sky {
+  background: linear-gradient(to top, #6c9fb2, #d0f0ff);
+  height: 60vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.sun {
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle, yellow, orange);
+  border-radius: 50%;
+  position: absolute;
+  top: 40px;
+  right: 60px;
+  box-shadow: 0 0 60px orange;
+}
+
+/* CLOUDS */
+.cloud {
+  position: absolute;
+  width: 100px;
+  height: 60px;
+  background: white;
+  border-radius: 50%;
+}
+
+.cloud::before,
+.cloud::after {
+  content: '';
+  position: absolute;
+  background: white;
+  width: 80px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.cloud::before {
+  top: -20px;
+  left: 20px;
+}
+.cloud::after {
+  top: 10px;
+  left: 40px;
+}
+
+.cloud1 {
+  top: 40px;
+  left: 80px;
+  animation: floatCloud 100s linear infinite;
+}
+.cloud2 {
+  top: 80px;
+  left: 220px;
+  animation: floatCloud 30s linear infinite;
+}
+.cloud3 {
+  top: 80px;
+  left: 220px;
+  animation: floatCloud 60s linear infinite;
+}
+
+@keyframes floatCloud {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(100vw);
+  }
+}
+
+/* MOUNTAINS */
+.mountain {
+  position: absolute;
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border-left: 150px solid transparent;
+  border-right: 150px solid transparent;
+  border-bottom: 150px solid rgb(37, 59, 50);
+  z-index: 1;
+}
+
+.mountain1 {
+  left: 20%;
+  bottom: -10px;
+}
+.mountain2 {
+  left: 50%;
+  bottom: -10px;
+}
+.mountain3 {
+  left: 60%;
+  bottom: -10px;
+}
+.mountain4 {
+  right: 80%;
+  bottom: -10px;
+}
+
+
+/* GROUND */
+.ground {
+  background-color: #34b734;
+  height: 40vh;
+  position: relative;
+  z-index: 2;
+}
+
+/* RIVER */
+.river {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 40px;
+  background: linear-gradient(to bottom, #2a728a, #1e90ff);
+  z-index: 2;
+}
+
+/* HOUSE */
+.house {
+  position: absolute;
+  bottom: 40px;
+  left: 50px;
+  z-index: 3;
+}
+
+.roof {
+  width: 100;
+  height: 0;
+  border-left: 60px solid transparent;
+  border-right: 60px solid transparent;
+  border-bottom: 60px solid rgb(63, 22, 22);
+}
+
+.walls {
+  width: 200px;
+  height: 100px;
+  background-color: #85a0b6;
+  border: 2px solid #333;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  padding: 10px 0;
+}
+
+.windows-top {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.window {
+  width: 25px;
+  height: 25px;
+  background-color: lightblue;
+  border: 2px solid #333;
+}
+
+.door {
+  width: 30px;
+  height: 80px;
+  background-color: sienna;
+  border: 2px solid #333;
+}
+
+/* TREE - Triangle Pine Style */
+.tree {
+  position: absolute;
+  bottom: 40px;
+  text-align: center;
+  z-index: 3;
+}
+
+.tree1 { left: 450px; }
+.tree2 { left: 330px; }
+.tree3 { left: 610px; }
+
+.trunk {
+  width: 20px;
+  height: 40px;
+  background-color: saddlebrown;
+  margin: 0 auto;
+}
+
+.pine {
+  width: 0;
+  height: 0;
+  border-left: 30px solid transparent;
+  border-right: 30px solid transparent;
+  border-bottom: 40px solid green;
+  margin: 0 auto;
+}
+
+.middle {
+  margin-top: -10px;
+}
+.bottom {
+  margin-top: -15px;
+}
+.car {
+  position: absolute;
+  bottom: 10px;
+  left: -150px;
+  width: 100px;
+  height: 40px;
+  animation: drive 40s linear infinite;
+  z-index: 4;
+}
+
+.car-body {
+  width: 100px;
+  height: 30px;
+  background-color: rgb(227, 216, 216);
+  border-radius: 5px;
+  position: relative;
+}
+
+.wheel {
+  width: 20px;
+  height: 20px;
+  background-color: black;
+  border-radius: 50%;
+  position: absolute;
+  bottom: -10px;
+}
+
+.front-wheel {
+  left: 10px;
+}
+
+.back-wheel {
+  right: 10px;
+}
+
+@keyframes drive {
+  0% {
+    left: -150px;
+  }
+  100% {
+    left: 110%;
+  }
+}
+.bird {
+  position: absolute;
+  font-size: 24px;
+  color: black;
+  z-index: 5;
+  animation: flyBird 12s linear infinite;
+}
+
+.bird1 {
+  top: 50px;
+  left: -50px;
+  animation-delay: 10s;
+}
+
+.bird2 {
+  top: 100px;
+  left: -100px;
+  animation-delay: 12s;
+}
+
+.bird3 {
+  top: 150px;
+  left: -150px;
+  animation-delay: 6s;
+}
+
+@keyframes flyBird {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(120vw);
+  }
+}
+.animal {
+  position: absolute;
+  font-size: 32px;
+  z-index: 4;
+}
+
+.cow {
+  bottom: 50px;
+  right: 200px;
+}
+.cow1 {
+  bottom: 50px;
+  right: 250px;
+}
+.cow2 {
+  bottom: 50px;
+  right: 300px;
+}
+
+.sheep {
+  bottom: 60px;
+  left: 600px;
+}
+
+.dog {
+  bottom: 55px;
+  left: 400px;
+}
+
+
+
